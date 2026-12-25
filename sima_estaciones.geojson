@@ -21,10 +21,10 @@
         "Clave": "CE",
         "Zona": "CENTRO",
         "Municipio": "Monterrey",
-        "PM10_ugm3": 39.0,
+        "PM10_ugm3": 25.0,
         "PM10_Nivel": "Bueno",
-        "PM25_ugm3": 26.92,
-        "PM25_Nivel": "Aceptable"
+        "PM25_ugm3": 7.4,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -41,10 +41,10 @@
         "Clave": "SE",
         "Zona": "SURESTE",
         "Municipio": "Guadalupe",
-        "PM10_ugm3": 78.309,
-        "PM10_Nivel": "Mala",
-        "PM25_ugm3": 45.237,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 34.572,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 10.631,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -61,10 +61,10 @@
         "Clave": "NE",
         "Zona": "NORESTE",
         "Municipio": "San Nicolás",
-        "PM10_ugm3": 49.0,
-        "PM10_Nivel": "Aceptable",
-        "PM25_ugm3": 24.0,
-        "PM25_Nivel": "Aceptable"
+        "PM10_ugm3": 27.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 7.0,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -81,10 +81,10 @@
         "Clave": "NO",
         "Zona": "NOROESTE",
         "Municipio": "Monterrey",
-        "PM10_ugm3": 73.0,
-        "PM10_Nivel": "Mala",
-        "PM25_ugm3": 52.0,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 15.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 4.0,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -101,9 +101,9 @@
         "Clave": "SO",
         "Zona": "SUROESTE",
         "Municipio": "Santa Catarina",
-        "PM10_ugm3": 32.0,
+        "PM10_ugm3": 24.0,
         "PM10_Nivel": "Bueno",
-        "PM25_ugm3": 15.0,
+        "PM25_ugm3": 14.0,
         "PM25_Nivel": "Bueno"
       }
     },
@@ -121,10 +121,10 @@
         "Clave": "NO2",
         "Zona": "NOROESTE 2",
         "Municipio": "García",
-        "PM10_ugm3": 58.0,
-        "PM10_Nivel": "Aceptable",
-        "PM25_ugm3": 22.27,
-        "PM25_Nivel": "Aceptable"
+        "PM10_ugm3": 34.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 9.85,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -141,10 +141,10 @@
         "Clave": "N",
         "Zona": "NORTE",
         "Municipio": "Escobedo",
-        "PM10_ugm3": 72.0,
-        "PM10_Nivel": "Mala",
-        "PM25_ugm3": 60.0,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 32.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 13.0,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -161,10 +161,10 @@
         "Clave": "NE2",
         "Zona": "NORESTE 2",
         "Municipio": "Apodaca",
-        "PM10_ugm3": 47.0,
-        "PM10_Nivel": "Aceptable",
-        "PM25_ugm3": 47.0,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 23.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": "ND",
+        "PM25_Nivel": "Sin datos"
       }
     },
     {
@@ -181,10 +181,10 @@
         "Clave": "SE2",
         "Zona": "SURESTE 2",
         "Municipio": "Juárez",
-        "PM10_ugm3": 58.297,
-        "PM10_Nivel": "Aceptable",
-        "PM25_ugm3": 31.316,
-        "PM25_Nivel": "Aceptable"
+        "PM10_ugm3": 29.024,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 8.995,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -201,9 +201,9 @@
         "Clave": "SO2",
         "Zona": "SUROESTE 2",
         "Municipio": "San Pedro",
-        "PM10_ugm3": 20.0,
+        "PM10_ugm3": 14.0,
         "PM10_Nivel": "Bueno",
-        "PM25_ugm3": 6.0,
+        "PM25_ugm3": 3.0,
         "PM25_Nivel": "Bueno"
       }
     },
@@ -221,10 +221,10 @@
         "Clave": "SE3",
         "Zona": "SURESTE 3",
         "Municipio": "Cadereyta",
-        "PM10_ugm3": 32.0,
+        "PM10_ugm3": 24.0,
         "PM10_Nivel": "Bueno",
-        "PM25_ugm3": 9.0,
-        "PM25_Nivel": "Bueno"
+        "PM25_ugm3": "ND",
+        "PM25_Nivel": "Sin datos"
       }
     },
     {
@@ -241,10 +241,10 @@
         "Clave": "N2",
         "Zona": "NORTE 2",
         "Municipio": "San Nicolás",
-        "PM10_ugm3": 89.0,
-        "PM10_Nivel": "Mala",
-        "PM25_ugm3": 39.0,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 23.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 5.0,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -261,10 +261,10 @@
         "Clave": "S",
         "Zona": "SUR",
         "Municipio": "Monterrey",
-        "PM10_ugm3": 76.642,
-        "PM10_Nivel": "Mala",
-        "PM25_ugm3": 44.337,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 29.905,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 9.227,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -281,10 +281,10 @@
         "Clave": "NE3",
         "Zona": "ESTE",
         "Municipio": "Pesquería",
-        "PM10_ugm3": 56.352,
-        "PM10_Nivel": "Aceptable",
-        "PM25_ugm3": 34.395,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 30.746,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 5.084,
+        "PM25_Nivel": "Bueno"
       }
     },
     {
@@ -301,10 +301,10 @@
         "Clave": "NO3",
         "Zona": "NOROESTE 3",
         "Municipio": "García",
-        "PM10_ugm3": 62.0,
-        "PM10_Nivel": "Mala",
-        "PM25_ugm3": 38.0,
-        "PM25_Nivel": "Mala"
+        "PM10_ugm3": 39.0,
+        "PM10_Nivel": "Bueno",
+        "PM25_ugm3": 11.0,
+        "PM25_Nivel": "Bueno"
       }
     }
   ]
